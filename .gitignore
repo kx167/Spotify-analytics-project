@@ -1,0 +1,6 @@
+dataset.csv
+spotify.db
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
